@@ -15,7 +15,7 @@ Tout est traduit directement depuis le chinois : les dialogues, les menus et les
 1. Télécharge le jeu original. Le lien est sur [cette page](https://jeux-rpgmaker-fr.vercel.app/#jeux). Décompresse-le avec 7-Zip ou WinRAR, et garde une copie du dossier.
 2. Télécharge le zip du patch sur la page [Releases](../../releases/latest) et mets tout son contenu dans le dossier du jeu, à côté de `Game.exe`.
 3. Double-clique sur `Installer le patch.bat` et attends la fin.
-4. Lance `Game.exe`. Si le jeu affiche « Fichier introuvable », c'est que ses fichiers ont des noms chinois et que ton Windows est réglé dans une autre langue. Il faut le lancer en chinois simplifié : avec Locale Emulator, ou en réglant la « langue des programmes non Unicode » de Windows sur le chinois simplifié. Évite le mode japonais, il manquerait des images et des musiques.
+4. Lance `Game.exe`. Tu n'as rien d'autre à installer, et Windows peut rester en français. Un dossier `FR_noms` apparaît au premier lancement, laisse-le en place.
 
 Windows peut afficher un avertissement, car le `.bat` n'est pas signé. Clique sur « Informations complémentaires » puis « Exécuter quand même ». Le script qui fait le travail est `patch-fr/_outil.ps1`, et tu peux le lire dans le Bloc-notes.
 
